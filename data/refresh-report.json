@@ -1,21 +1,21 @@
 {
-  "checkedAt": "2026-11-15",
+  "checkedAt": "2026-11-22",
   "schedule": "Sundays 06:00 Asia/Kolkata",
-  "checked": 1134,
-  "changed": 0,
+  "checked": 1141,
+  "changed": 18,
   "added": 25,
   "sources": [
     {
       "brand": "Seiko",
       "feed": "https://seikowatches.co.in/products.json",
-      "products": 320,
+      "products": 319,
       "pricesMatched": 0
     },
     {
       "brand": "Timex",
       "feed": "https://shop.timexindia.com/products.json",
-      "products": 3371,
-      "pricesMatched": 125
+      "products": 2940,
+      "pricesMatched": 119
     },
     {
       "brand": "Titan",
@@ -27,7 +27,7 @@
       "brand": "Fossil",
       "feed": "https://zimsonwatches.com/collections/fossil/products.json",
       "products": 205,
-      "pricesMatched": 86
+      "pricesMatched": 98
     },
     {
       "brand": "Omega",
@@ -810,7 +810,15 @@
       "reason": "Source unavailable (curl 22)"
     },
     {
+      "id": "timex-twtl16402t",
+      "reason": "Source unavailable (curl 22)"
+    },
+    {
       "id": "seiko-spc135p1",
+      "reason": "Source unavailable (curl 22)"
+    },
+    {
+      "id": "timex-twtl16401t",
       "reason": "Source unavailable (curl 22)"
     },
     {
@@ -926,6 +934,10 @@
       "reason": "Source unavailable (curl 22)"
     },
     {
+      "id": "timex-twtl16400t",
+      "reason": "Source unavailable (curl 22)"
+    },
+    {
       "id": "seiko-sje075j1",
       "reason": "Source unavailable (curl 22)"
     },
@@ -958,11 +970,23 @@
       "reason": "Source unavailable (curl 22)"
     },
     {
+      "id": "timex-twtl12113",
+      "reason": "Source unavailable (curl 22)"
+    },
+    {
       "id": "seiko-ssc601p1",
       "reason": "Source unavailable (curl 22)"
     },
     {
+      "id": "timex-twtg12112",
+      "reason": "Source unavailable (curl 22)"
+    },
+    {
       "id": "seiko-ssc599p1",
+      "reason": "Source unavailable (curl 22)"
+    },
+    {
+      "id": "timex-twtg12111",
       "reason": "Source unavailable (curl 22)"
     },
     {
@@ -971,6 +995,10 @@
     },
     {
       "id": "seiko-ssc487p1",
+      "reason": "Source unavailable (curl 22)"
+    },
+    {
+      "id": "timex-twtg12109",
       "reason": "Source unavailable (curl 22)"
     },
     {
@@ -995,6 +1023,50 @@
     },
     {
       "id": "seiko-sne533p1",
+      "reason": "Source unavailable (curl 22)"
+    },
+    {
+      "id": "timex-twel18720",
+      "reason": "Source unavailable (curl 22)"
+    },
+    {
+      "id": "timex-twel18719",
+      "reason": "Source unavailable (curl 22)"
+    },
+    {
+      "id": "timex-twel23903",
+      "reason": "Source unavailable (curl 22)"
+    },
+    {
+      "id": "timex-twel23902",
+      "reason": "Source unavailable (curl 22)"
+    },
+    {
+      "id": "timex-twel23901",
+      "reason": "Source unavailable (curl 22)"
+    },
+    {
+      "id": "timex-twel23900",
+      "reason": "Source unavailable (curl 22)"
+    },
+    {
+      "id": "timex-twel23804",
+      "reason": "Source unavailable (curl 22)"
+    },
+    {
+      "id": "timex-twel23803",
+      "reason": "Source unavailable (curl 22)"
+    },
+    {
+      "id": "timex-twel23802",
+      "reason": "Source unavailable (curl 22)"
+    },
+    {
+      "id": "timex-twel23801",
+      "reason": "Source unavailable (curl 22)"
+    },
+    {
+      "id": "timex-twel23800",
       "reason": "Source unavailable (curl 22)"
     },
     {
