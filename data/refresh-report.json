@@ -1,9 +1,9 @@
 {
-  "checkedAt": "2026-11-22",
+  "checkedAt": "2026-11-29",
   "schedule": "Sundays 06:00 Asia/Kolkata",
-  "checked": 1141,
-  "changed": 18,
-  "added": 25,
+  "checked": 1161,
+  "changed": 0,
+  "added": 24,
   "sources": [
     {
       "brand": "Seiko",
@@ -14,8 +14,8 @@
     {
       "brand": "Timex",
       "feed": "https://shop.timexindia.com/products.json",
-      "products": 2940,
-      "pricesMatched": 119
+      "products": 2977,
+      "pricesMatched": 131
     },
     {
       "brand": "Titan",
@@ -26,8 +26,8 @@
     {
       "brand": "Fossil",
       "feed": "https://zimsonwatches.com/collections/fossil/products.json",
-      "products": 205,
-      "pricesMatched": 98
+      "products": 203,
+      "pricesMatched": 110
     },
     {
       "brand": "Omega",
@@ -37,7 +37,7 @@
     },
     {
       "brand": "Tissot",
-      "newModels": 1
+      "newModels": 0
     },
     {
       "brand": "Hamilton",
@@ -239,6 +239,10 @@
     },
     {
       "id": "casio-ga1101b",
+      "reason": "Source unavailable (curl 22)"
+    },
+    {
+      "id": "tissot-t1256171705103",
       "reason": "Source unavailable (curl 22)"
     },
     {
@@ -626,6 +630,10 @@
       "reason": "Source unavailable (curl 22)"
     },
     {
+      "id": "tissot-t1294102203100",
+      "reason": "Source unavailable (curl 22)"
+    },
+    {
       "id": "citizen-bm733458b",
       "reason": "No exact-reference INR offer in supported markup"
     },
@@ -738,6 +746,10 @@
       "reason": "Source unavailable (curl 22)"
     },
     {
+      "id": "tissot-t1260101611302",
+      "reason": "Source unavailable (curl 22)"
+    },
+    {
       "id": "seiko-swr033p1",
       "reason": "Source unavailable (curl 22)"
     },
@@ -807,6 +819,10 @@
     },
     {
       "id": "seiko-ssc357p1",
+      "reason": "Source unavailable (curl 22)"
+    },
+    {
+      "id": "tissot-t0636101103800",
       "reason": "Source unavailable (curl 22)"
     },
     {
@@ -1067,6 +1083,10 @@
     },
     {
       "id": "timex-twel23800",
+      "reason": "Source unavailable (curl 22)"
+    },
+    {
+      "id": "tissot-t1394071109100",
       "reason": "Source unavailable (curl 22)"
     },
     {
