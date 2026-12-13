@@ -1,9 +1,9 @@
 {
-  "checkedAt": "2026-12-06",
+  "checkedAt": "2026-12-13",
   "schedule": "Sundays 06:00 Asia/Kolkata",
-  "checked": 1185,
-  "changed": 4,
-  "added": 24,
+  "checked": 1209,
+  "changed": 11,
+  "added": 14,
   "sources": [
     {
       "brand": "Seiko",
@@ -15,7 +15,7 @@
       "brand": "Timex",
       "feed": "https://shop.timexindia.com/products.json",
       "products": 2977,
-      "pricesMatched": 143
+      "pricesMatched": 155
     },
     {
       "brand": "Titan",
@@ -26,18 +26,18 @@
     {
       "brand": "Fossil",
       "feed": "https://zimsonwatches.com/collections/fossil/products.json",
-      "products": 203,
-      "pricesMatched": 122
+      "products": 202,
+      "pricesMatched": 133
     },
     {
       "brand": "Omega",
       "feed": "https://zimsonwatches.com/collections/omega/products.json",
-      "products": 277,
+      "products": 276,
       "pricesMatched": 31
     },
     {
       "brand": "Tissot",
-      "newModels": 0
+      "newModels": 2
     },
     {
       "brand": "Hamilton",
