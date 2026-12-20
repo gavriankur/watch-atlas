@@ -1,33 +1,33 @@
 {
-  "checkedAt": "2026-12-13",
+  "checkedAt": "2026-12-20",
   "schedule": "Sundays 06:00 Asia/Kolkata",
-  "checked": 1209,
-  "changed": 11,
-  "added": 14,
+  "checked": 1182,
+  "changed": 1,
+  "added": 12,
   "sources": [
     {
       "brand": "Seiko",
       "feed": "https://seikowatches.co.in/products.json",
-      "products": 320,
+      "products": 325,
       "pricesMatched": 0
     },
     {
       "brand": "Timex",
       "feed": "https://shop.timexindia.com/products.json",
       "products": 2977,
-      "pricesMatched": 155
+      "pricesMatched": 167
     },
     {
       "brand": "Titan",
       "feed": "https://gangaramwatchgallery.com/products.json",
-      "products": 3829,
+      "products": 3859,
       "pricesMatched": 77
     },
     {
       "brand": "Fossil",
       "feed": "https://zimsonwatches.com/collections/fossil/products.json",
-      "products": 202,
-      "pricesMatched": 133
+      "products": 204,
+      "pricesMatched": 132
     },
     {
       "brand": "Omega",
@@ -37,11 +37,11 @@
     },
     {
       "brand": "Tissot",
-      "newModels": 2
+      "newModels": 0
     },
     {
       "brand": "Hamilton",
-      "newModels": 0
+      "error": "Source unavailable (curl 22)"
     }
   ],
   "success": true
