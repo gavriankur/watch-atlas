@@ -1,32 +1,32 @@
 {
-  "checkedAt": "2026-12-20",
+  "checkedAt": "2026-12-27",
   "schedule": "Sundays 06:00 Asia/Kolkata",
-  "checked": 1182,
-  "changed": 1,
-  "added": 12,
+  "checked": 1235,
+  "changed": 0,
+  "added": 14,
   "sources": [
     {
       "brand": "Seiko",
       "feed": "https://seikowatches.co.in/products.json",
-      "products": 325,
+      "products": 327,
       "pricesMatched": 0
     },
     {
       "brand": "Timex",
       "feed": "https://shop.timexindia.com/products.json",
       "products": 2977,
-      "pricesMatched": 167
+      "pricesMatched": 179
     },
     {
       "brand": "Titan",
       "feed": "https://gangaramwatchgallery.com/products.json",
-      "products": 3859,
+      "products": 3921,
       "pricesMatched": 77
     },
     {
       "brand": "Fossil",
       "feed": "https://zimsonwatches.com/collections/fossil/products.json",
-      "products": 204,
+      "products": 202,
       "pricesMatched": 132
     },
     {
@@ -37,11 +37,11 @@
     },
     {
       "brand": "Tissot",
-      "newModels": 0
+      "newModels": 2
     },
     {
       "brand": "Hamilton",
-      "error": "Source unavailable (curl 22)"
+      "newModels": 0
     }
   ],
   "unavailable": [
@@ -270,10 +270,6 @@
       "reason": "No exact-reference INR offer in supported markup"
     },
     {
-      "id": "hamilton-h69509140",
-      "reason": "Source unavailable (curl 22)"
-    },
-    {
       "id": "swatch-so29z150",
       "reason": "No exact-reference INR offer in supported markup"
     },
@@ -430,10 +426,6 @@
       "reason": "No exact-reference INR offer in supported markup"
     },
     {
-      "id": "hamilton-h69509110",
-      "reason": "Source unavailable (curl 22)"
-    },
-    {
       "id": "swatch-so28b113",
       "reason": "No exact-reference INR offer in supported markup"
     },
@@ -452,10 +444,6 @@
     {
       "id": "citizen-bm762083l",
       "reason": "No exact-reference INR offer in supported markup"
-    },
-    {
-      "id": "hamilton-h69509930",
-      "reason": "Source unavailable (curl 22)"
     },
     {
       "id": "swatch-so28n702",
@@ -498,10 +486,6 @@
       "reason": "No exact-reference INR offer in supported markup"
     },
     {
-      "id": "hamilton-h76409140",
-      "reason": "Source unavailable (curl 22)"
-    },
-    {
       "id": "swatch-so28b704",
       "reason": "No exact-reference INR offer in supported markup"
     },
@@ -520,10 +504,6 @@
     {
       "id": "citizen-bm763080e",
       "reason": "No exact-reference INR offer in supported markup"
-    },
-    {
-      "id": "hamilton-h77506540",
-      "reason": "Source unavailable (curl 22)"
     },
     {
       "id": "swatch-so29z157",
@@ -586,10 +566,6 @@
       "reason": "No exact-reference INR offer in supported markup"
     },
     {
-      "id": "hamilton-h76709510",
-      "reason": "Source unavailable (curl 22)"
-    },
-    {
       "id": "swatch-yvs454",
       "reason": "No exact-reference INR offer in supported markup"
     },
@@ -608,10 +584,6 @@
     {
       "id": "citizen-ca459081x",
       "reason": "No exact-reference INR offer in supported markup"
-    },
-    {
-      "id": "hamilton-h64635560",
-      "reason": "Source unavailable (curl 22)"
     },
     {
       "id": "rolex-1262030058",
@@ -686,10 +658,6 @@
       "reason": "No exact-reference INR offer in supported markup"
     },
     {
-      "id": "hamilton-h77765541",
-      "reason": "Source unavailable (curl 22)"
-    },
-    {
       "id": "seiko-ssh071j1",
       "reason": "Source unavailable (curl 22)"
     },
@@ -712,10 +680,6 @@
     {
       "id": "citizen-ca450083m",
       "reason": "No exact-reference INR offer in supported markup"
-    },
-    {
-      "id": "hamilton-h76265810",
-      "reason": "Source unavailable (curl 22)"
     },
     {
       "id": "seiko-ssh045j1",
@@ -742,10 +706,6 @@
       "reason": "No exact-reference INR offer in supported markup"
     },
     {
-      "id": "hamilton-h76205530",
-      "reason": "Source unavailable (curl 22)"
-    },
-    {
       "id": "seiko-spl059p1",
       "reason": "Source unavailable (curl 22)"
     },
@@ -756,10 +716,6 @@
     {
       "id": "citizen-bm733385e",
       "reason": "No exact-reference INR offer in supported markup"
-    },
-    {
-      "id": "hamilton-h76419931",
-      "reason": "Source unavailable (curl 22)"
     },
     {
       "id": "seiko-spl057p1",
@@ -775,10 +731,6 @@
     },
     {
       "id": "seiko-sup432p1",
-      "reason": "Source unavailable (curl 22)"
-    },
-    {
-      "id": "hamilton-h24635330",
       "reason": "Source unavailable (curl 22)"
     },
     {
@@ -814,15 +766,7 @@
       "reason": "Source unavailable (curl 22)"
     },
     {
-      "id": "hamilton-h24432941",
-      "reason": "Source unavailable (curl 22)"
-    },
-    {
       "id": "seiko-srz516p1",
-      "reason": "Source unavailable (curl 22)"
-    },
-    {
-      "id": "hamilton-h24535331",
       "reason": "Source unavailable (curl 22)"
     },
     {
@@ -842,19 +786,11 @@
       "reason": "Source unavailable (curl 22)"
     },
     {
-      "id": "hamilton-h24525331",
-      "reason": "Source unavailable (curl 22)"
-    },
-    {
       "id": "seiko-sky700p1",
       "reason": "Source unavailable (curl 22)"
     },
     {
       "id": "seiko-sky663p1",
-      "reason": "Source unavailable (curl 22)"
-    },
-    {
-      "id": "hamilton-h24301141",
       "reason": "Source unavailable (curl 22)"
     },
     {
@@ -867,10 +803,6 @@
     },
     {
       "id": "seiko-skk886p1",
-      "reason": "Source unavailable (curl 22)"
-    },
-    {
-      "id": "hamilton-h32215143",
       "reason": "Source unavailable (curl 22)"
     },
     {
@@ -898,10 +830,6 @@
       "reason": "Source unavailable (curl 22)"
     },
     {
-      "id": "hamilton-h32461141",
-      "reason": "Source unavailable (curl 22)"
-    },
-    {
       "id": "seiko-spc135p1",
       "reason": "Source unavailable (curl 22)"
     },
@@ -914,15 +842,7 @@
       "reason": "Source unavailable (curl 22)"
     },
     {
-      "id": "hamilton-h32461131",
-      "reason": "Source unavailable (curl 22)"
-    },
-    {
       "id": "seiko-sut154p1",
-      "reason": "Source unavailable (curl 22)"
-    },
-    {
-      "id": "hamilton-h32301141",
       "reason": "Source unavailable (curl 22)"
     },
     {
@@ -931,10 +851,6 @@
     },
     {
       "id": "seiko-srn062p1",
-      "reason": "Source unavailable (curl 22)"
-    },
-    {
-      "id": "hamilton-h32301171",
       "reason": "Source unavailable (curl 22)"
     },
     {
@@ -958,23 +874,11 @@
       "reason": "Source unavailable (curl 22)"
     },
     {
-      "id": "hamilton-h32675181",
-      "reason": "Source unavailable (curl 22)"
-    },
-    {
       "id": "seiko-ssb257p1",
       "reason": "Source unavailable (curl 22)"
     },
     {
-      "id": "hamilton-h32705501",
-      "reason": "Source unavailable (curl 22)"
-    },
-    {
       "id": "seiko-ssb177p1",
-      "reason": "Source unavailable (curl 22)"
-    },
-    {
-      "id": "hamilton-h32705180",
       "reason": "Source unavailable (curl 22)"
     },
     {
@@ -990,15 +894,7 @@
       "reason": "Source unavailable (curl 22)"
     },
     {
-      "id": "hamilton-h36109710",
-      "reason": "Source unavailable (curl 22)"
-    },
-    {
       "id": "seiko-spc248p1",
-      "reason": "Source unavailable (curl 22)"
-    },
-    {
-      "id": "hamilton-h38446730",
       "reason": "Source unavailable (curl 22)"
     },
     {
@@ -1010,19 +906,11 @@
       "reason": "Source unavailable (curl 22)"
     },
     {
-      "id": "hamilton-h36139520",
-      "reason": "Source unavailable (curl 22)"
-    },
-    {
       "id": "seiko-spc241p1",
       "reason": "Source unavailable (curl 22)"
     },
     {
       "id": "seiko-spc237p1",
-      "reason": "Source unavailable (curl 22)"
-    },
-    {
-      "id": "hamilton-h38429861",
       "reason": "Source unavailable (curl 22)"
     },
     {
@@ -1034,23 +922,11 @@
       "reason": "Source unavailable (curl 22)"
     },
     {
-      "id": "hamilton-h38429591",
-      "reason": "Source unavailable (curl 22)"
-    },
-    {
       "id": "seiko-spc227p1",
       "reason": "Source unavailable (curl 22)"
     },
     {
-      "id": "hamilton-h52304530",
-      "reason": "Source unavailable (curl 22)"
-    },
-    {
       "id": "seiko-ssc642p1",
-      "reason": "Source unavailable (curl 22)"
-    },
-    {
-      "id": "hamilton-h52314530",
       "reason": "Source unavailable (curl 22)"
     },
     {
@@ -1082,10 +958,6 @@
       "reason": "Source unavailable (curl 22)"
     },
     {
-      "id": "hamilton-h52414131",
-      "reason": "Source unavailable (curl 22)"
-    },
-    {
       "id": "seiko-sse170j1",
       "reason": "Source unavailable (curl 22)"
     },
@@ -1110,10 +982,6 @@
       "reason": "Source unavailable (curl 22)"
     },
     {
-      "id": "hamilton-h82535140",
-      "reason": "Source unavailable (curl 22)"
-    },
-    {
       "id": "seiko-ssc603p1",
       "reason": "Source unavailable (curl 22)"
     },
@@ -1122,19 +990,11 @@
       "reason": "Source unavailable (curl 22)"
     },
     {
-      "id": "hamilton-h82555330",
-      "reason": "Source unavailable (curl 22)"
-    },
-    {
       "id": "seiko-ssc601p1",
       "reason": "Source unavailable (curl 22)"
     },
     {
       "id": "timex-twtg12112",
-      "reason": "Source unavailable (curl 22)"
-    },
-    {
-      "id": "hamilton-h82555130",
       "reason": "Source unavailable (curl 22)"
     },
     {
@@ -1150,10 +1010,6 @@
       "reason": "Source unavailable (curl 22)"
     },
     {
-      "id": "hamilton-h77855330",
-      "reason": "Source unavailable (curl 22)"
-    },
-    {
       "id": "seiko-ssc487p1",
       "reason": "Source unavailable (curl 22)"
     },
@@ -1166,15 +1022,7 @@
       "reason": "Source unavailable (curl 22)"
     },
     {
-      "id": "hamilton-h82555150",
-      "reason": "Source unavailable (curl 22)"
-    },
-    {
       "id": "seiko-ssa303j1",
-      "reason": "Source unavailable (curl 22)"
-    },
-    {
-      "id": "hamilton-h82395332",
       "reason": "Source unavailable (curl 22)"
     },
     {
@@ -1186,23 +1034,11 @@
       "reason": "Source unavailable (curl 22)"
     },
     {
-      "id": "hamilton-h77845330",
-      "reason": "Source unavailable (curl 22)"
-    },
-    {
       "id": "seiko-sut321p1",
       "reason": "Source unavailable (curl 22)"
     },
     {
-      "id": "hamilton-h77825331",
-      "reason": "Source unavailable (curl 22)"
-    },
-    {
       "id": "seiko-sne533p1",
-      "reason": "Source unavailable (curl 22)"
-    },
-    {
-      "id": "hamilton-h77825330",
       "reason": "Source unavailable (curl 22)"
     },
     {

@@ -1,6 +1,6 @@
 {
-  "checkedAt": "2026-12-20",
-  "references": 1498,
+  "checkedAt": "2026-12-27",
+  "references": 1512,
   "brands": {
     "Rolex": 30,
     "Omega": 31,
@@ -8,16 +8,16 @@
     "Fossil": 152,
     "Seiko": 211,
     "Casio": 31,
-    "Tissot": 174,
+    "Tissot": 176,
     "Citizen": 40,
     "Titan": 79,
-    "Timex": 197,
+    "Timex": 209,
     "Hamilton": 111,
     "Longines": 58,
     "Swatch": 26
   },
-  "priced": 1484,
-  "manufacturerSourced": 1238,
+  "priced": 1498,
+  "manufacturerSourced": 1252,
   "minimumSpecFields": 7,
   "rejected": []
 }
